@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "technical-writing-density": {
+      "commit": "55d9dc6ddb969eb24d4a8d99a64a4b423f18c72c",
+      "computedHash": "fcdac3650fd9820e10f1673f94fddbfe5fae17611710a1ebb8cf67aa3b29b948",
+      "skillPath": "skills/technical-writing-density/SKILL.md",
+      "source": "mlwelles/technical-writing-density",
+      "sourceType": "github"
+    },
+    "writing-clearly-and-concisely": {
+      "commit": "3027f20f3181758385a1bb8c022d4041dfb4de84",
+      "computedHash": "054d0502e8adb60b0b62c3b144bae30b27e9bcc3d4089b33404f10b5a9a27bb4",
+      "skillPath": "skills/writing-clearly-and-concisely/SKILL.md",
+      "source": "softaworks/agent-toolkit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
