@@ -44,3 +44,6 @@ jobs:
 
       - name: Build the application
         run: pnpm build
+
+      - name: Build for Cloudflare Workers
+        run: pnpm run build:vinext
