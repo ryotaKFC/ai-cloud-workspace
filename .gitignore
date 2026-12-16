@@ -26,6 +26,8 @@
 
 # deployment
 .vercel
+/.cloudflare/
+/.vinext/
 
 # logs
 npm-debug.log*
